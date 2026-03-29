@@ -1,0 +1,128 @@
+body {
+    background: #6f8668;
+    font-family: 'Lora', serif;
+}
+ 
+h1, h2 {
+    color: #F5E6C8;
+    text-decoration: underline;
+    text-align: center;
+}
+
+p, label, li, table {
+  color: #f8d7ae;
+}
+
+p::first-letter {
+    font-size: 2em;
+}
+
+footer {
+    font-size: 11px
+}
+
+a {
+    color: #f7c86a;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #F5E6C8;
+    margin: 32px 0;
+    opacity: 0.4;
+}
+
+.descricao {
+    text-align:center;
+}
+
+
+#foto_gabo {
+    width:400px;
+    border-radius:12px;
+    display:block;
+    margin: 0 auto;
+    opacity:0.9;
+}
+
+#realismo_magico_marquez {
+    width: 200px;
+    border-radius:12px;
+    float: right;        
+    margin-left: 16px; 
+    margin-bottom: 8px;
+    opacity:0.8;
+}
+
+#goodreads {
+    width:100px;
+    border-radius:12px;
+    display:block;
+    margin: 0 auto;
+}
+
+iframe {
+    border-radius:12px;
+    display:block;
+    margin: 0 auto;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+}
+
+th, td {
+    border: 1px solid #F5E6C8;
+    padding: 10px;
+    text-align: left;
+}
+
+caption {
+    font-size: 1.1em;
+    margin-bottom: 8px;
+}
+
+tfoot td {
+    border-left: none;            
+    border-right: none;            
+    border-bottom: none;           
+    padding-top: 12px;
+}
+
+label, input, select, textarea {
+    display: block;
+    margin-bottom: 8px;
+}
+
+div input {
+    display: inline;
+}
+
+div label {
+    display: inline;
+}
+
+fieldset {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+fieldset div {
+    display: flex;
+    flex-direction: column;
+}
+
+fieldset div.campo-largo {
+    grid-column: span 2;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+legend {
+    color: #F5E6C8;
+}
